@@ -1,0 +1,17 @@
+{
+  "name": "chisel-cli",
+  "version": "0.0.1",
+  "description": "Placeholder package to reserve the chisel-cli name.",
+  "license": "SEE LICENSE IN LICENSE",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bruce/chisel-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bruce/chisel-cli/issues"
+  },
+  "homepage": "https://github.com/bruce/chisel-cli",
+  "bin": {
+    "chisel": "bin/chisel.js"
+  }
+}
